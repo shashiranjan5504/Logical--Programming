@@ -4,10 +4,28 @@ public class ArmstrongNum {
         System.out.println("Enter the number");
         Scanner scan = new Scanner(System.in);
         int n = scan.nextInt();
-        if (isArmstrong(n))
+        if (n <=0)
+            System.out.println("not Armstrong Number ");
+        else if (isArmstrong(n))
+            /* if (n <= 0)
+            System.out.println("not Armstrong Number ");
+            
+            if (isArmstrong(n))
+            System.out.println("Armstrong Number ");
+            else 
+            System.out.println("Not Armstrong Number");
+            ❗ What happens here?
+            
+            If user enters -153
+                Output will be:
+            
+                not Armstrong Number
+                Not Armstrong Number  
+                so use if else ladder statement           */
             System.out.println("Armstrong Number ");
         else 
-            System.out.println("Not Armstrong");
+            System.out.println("Not Armstrong Number");
+        scan.close();
         
     }
 
